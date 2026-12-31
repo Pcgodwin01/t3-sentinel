@@ -1,0 +1,6 @@
+{
+  "brandName": "Acme",
+  "products": [
+    { "id": 1, "product_name": "Acme X1", "price": 1299.99, "stock_status": "in_stock", "description": "Laptop with 12GB RAM" }
+  ]
+}
