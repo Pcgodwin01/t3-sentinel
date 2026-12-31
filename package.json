@@ -38,12 +38,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Yungmeka/t3-sentinel.git"
+    "url": "git+https://github.com/Pcgodwin01/t3-sentinel.git"
   },
   "bugs": {
-    "url": "https://github.com/Yungmeka/t3-sentinel/issues"
+    "url": "https://github.com/Pcgodwin01/t3-sentinel/issues"
   },
-  "homepage": "https://github.com/Yungmeka/t3-sentinel#readme",
+  "homepage": "https://github.com/Pcgodwin01/t3-sentinel#readme",
   "devDependencies": {
     "@types/node": "^22.20.8",
     "typescript": "^7.1.2"

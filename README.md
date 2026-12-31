@@ -11,7 +11,7 @@ Check AI-generated text against your product catalog, and fix wrong prices, stoc
 Not on npm yet. Install from GitHub source:
 
 ```bash
-git clone https://github.com/Yungmeka/t3-sentinel.git
+git clone https://github.com/Pcgodwin01/t3-sentinel.git
 cd t3-sentinel
 npm ci && npm run build
 npm link            # then, in your own project: npm link t3-sentinel
@@ -79,7 +79,7 @@ Each claim is `accurate`, `hallucinated` or `unverified`. If your data doesn't s
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Examples of real AI mistakes that Sentinel misses are especially useful.
 
-Sentinel was extracted from [T3](https://github.com/Yungmeka/T3-Platform), which began at Lane College for the HBCU Battle of the Brains 2026.
+Sentinel was extracted from [T3](https://www.t3tx.com), which began at Lane College for the HBCU Battle of the Brains 2026.
 
 ## License
 
